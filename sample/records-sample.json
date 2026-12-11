@@ -4,13 +4,13 @@
   "source": "U.S. government UAP records released under PURSUE (Presidential Unsealing and Reporting System for UAP Encounters), https://www.war.gov/UFO/; and Spain's Air Force UFO files (\"Expedientes OVNI\"), Biblioteca Virtual de Defensa, https://bibliotecavirtual.defensa.gob.es/BVMDefensa/exp_ovni/es/inicio/inicio.do, CC BY 4.0, Fuente: Biblioteca Central del Ejército del Aire y del Espacio / Biblioteca Virtual de Defensa",
   "note": "PURSUE records are U.S. government releases; their descriptions are war.gov's own. Records with collection es-ea are Spain's Air Force UFO files (Ejército del Aire, \"Expedientes OVNI\"), published by the Biblioteca Virtual de Defensa under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse of them must carry their attribution field, \"Fuente: Biblioteca Central del Ejército del Aire y del Espacio / Biblioteca Virtual de Defensa\"; their title_en, description_en and English page text are machine translations made by this archive, not official ones. corrected_by_archive names the fields where this archive corrected war.gov's data file, and archive_note says why where the record page does. Audio transcripts and OCR text are machine-made by this archive and contain errors. Topics and case files are this archive's. Machine summaries are machine-written and not government text; only those checked against what they were written from (machine_summary_basis) are included. Earlier versions war.gov replaced are not included. Cite each record by its record_url. Terms: https://declassifieduap.org/terms This is a sample; the full catalog is at https://declassifieduap.org/developers",
   "access": "Scripts need a free key for these downloads, the JSON endpoints and the media files from January 4, 2027: https://declassifieduap.org/developers (send it as an X-API-Key header). Reading the site needs none.",
-  "generated_on": "2026-11-26",
+  "generated_on": "2026-12-11",
   "formats": {
     "json": "UTF-8 JSON: one object holding these notes, \"fields\" (the data dictionary) and \"records\", one object per record with every field in the dictionary's order. Lists are arrays; a missing value is null.",
     "csv": "UTF-8 with a byte-order mark (so Excel reads accents and curly quotes), comma-separated, CRLF line endings; a header row of field names, then one row per record in the JSON's order. A field holding a comma, a quote or a line break is in double quotes, with \"\" for a quote inside it; line breaks inside a field are LF. Lists (topics, corrected_by_archive) are joined with |; yes/no fields are written true or false; an empty cell is null.",
     "jsonl": "gzip-compressed JSON Lines, UTF-8: one record per line, in the JSON's order, each with code, slug, title, agency, media_type, release, record_url, text_kind, text_unit and pages, a list of {n, url, text}: one per page of a PDF (url = that page's citation address) or per part of an audio transcript (url = the record page)."
   },
-  "record_count_full": 602,
+  "record_count_full": 683,
   "records": [
     {
       "code": "ES-EA-001",

@@ -2,6 +2,13 @@
 
 Changes to the catalog, newest first: corrections this archive made, and changes war.gov made to its releases. Each corrected record also carries `corrected_by_archive` and `archive_note` in the data.
 
+## 2026-12-11
+
+- war.gov PURSUE **Release 09**: 81 records (78 PDFs, 3 audio recordings), in the catalog the same day. Most are 1952 Air Force and Project Blue Book files on the July 1952 Washington, D.C. sightings, with the audio of General Samford's press conference of July 29, 1952. Two agencies are new: the Federal Aviation Administration (12 Skywatch incident reports, `FAA-UAP-D001` to `D012`) and the National Archives (2 records from the George W. Bush Presidential Library, `NARA-UAP-D001` and `D002`).
+- **Corrections, with notes:** `DOW-UAP-D276`: war.gov's data file dates it 7/18/05, the year 2026 saved as a spreadsheet date; the catalog gives 2026. `DOW-UAP-D261` is placed at Hampton, Virginia, and `DOW-UAP-D217` at Round Bay, Maryland, where their pages put them. `FAA-UAP-D006` is in Washington State (Seattle Center), not Washington, D.C. 12 Release 09 records are papers, folders or briefings rather than reports of one incident (`no_incident`).
+- **Audio:** the three press conference recordings have transcripts made by machine speech recognition. They can mishear names and numbers: check against the audio.
+- **Places read from text:** the 1952 files name many places around Washington. Several first matched namesakes elsewhere (Andrews Field in Connecticut, National Airport in Kansas, New Castle in England); they now point to Andrews Air Force Base, Washington National Airport and New Castle, Delaware. The Andrews Field fix also moves a pin on `DOW-UAP-D094`.
+
 ## 2026-11-26
 
 - **Spain's Air Force UFO files.** 81 records, `ES-EA-001` to `ES-EA-081`: the Spanish Air Force's declassified files on sightings (1962 to 1995, the "Expedientes OVNI"), plus its UFO regulations of 1968 to 1985, from the Biblioteca Virtual de Defensa. They are not U.S. records and not part of PURSUE (`collection` is `es-ea`; PURSUE records are `pursue`). Their titles and text are in Spanish (`language`: `es`), with this archive's English machine translation beside them (`title_en`, `description_en`, and `text_en` on each page in the JSON Lines file; `translation_model` names the model). The translation is not official: quote the Spanish.
